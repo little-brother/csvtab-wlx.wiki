@@ -35,6 +35,8 @@ If the plugin folder contains `csvtab.ini` then settings will be read from it.
 |filter-text-color-dark|RGB(255, 255, 255)|
 |filter-back-color-dark|RGB(60, 60, 60)|
 
+> RGB color is a integer value. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899) utility to get the integer by a color.
+
 # How to build
 ```
 set "dir=%cd%"
