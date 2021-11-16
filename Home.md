@@ -35,7 +35,7 @@ If the plugin folder contains `csvtab.ini` then settings will be read from it.
 |filter-text-color-dark|RGB(255, 255, 255)|
 |filter-back-color-dark|RGB(60, 60, 60)|
 
-> RGB colors are integer values. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899) or [pixie](http://www.nattyware.com/pixie.php) utilities to get the integer by a color. 
+> RGB colors are integer values. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899). 
 
 # How to build
 ```
