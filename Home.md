@@ -29,6 +29,8 @@ If the plugin folder contains `csvtab.ini` then settings will be read from it.
 |filter-align|0 (-1 - left, 0 - center, 1 - right)|
 |dark-theme|0|
 |skip-comments|0|
+|trim-values|1|
+|copy-column|0|
 |text-color|RGB(0, 0, 0)|
 |back-color|RGB(255, 255, 255)|
 |back-color2|RGB(240, 240, 240)|
