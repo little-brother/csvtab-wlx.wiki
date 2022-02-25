@@ -15,6 +15,8 @@
 |Ctrl + C | Copy current value |
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
+|Ctrl + Column click| Hide column|
+|Ctrl + Space|Restore all hidden columns|
  
 # Settings
 Check `csvtab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
@@ -27,6 +29,7 @@ If the plugin folder contains `csvtab.ini` then settings will be read from it.
 |header-row|1|
 |filter-row|1|
 |filter-align|0 (-1 - left, 0 - center, 1 - right)|
+|filter-case-sensitive|0|
 |dark-theme|0|
 |skip-comments|0|
 |trim-values|1|
