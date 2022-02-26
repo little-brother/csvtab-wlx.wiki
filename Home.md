@@ -57,9 +57,9 @@ del csvtab.wlx64
 
 rem 32bit, mingw64
 set PATH=c:\mingw64\mingw32\bin;%PATH% 
-gcc.exe -Wl,--kill-at -shared -static main.c -o csvtab.wlx -m32 -s -Os -lgdi32 -lcomctl32
+gcc.exe -Wl,--kill-at -shared -static main.c -o csvtab.wlx -m32 -s -Os -lgdi32 -lcomctl32 -luxtheme
 
 rem 64bit, mingw64
 set PATH=c:\mingw64\mingw64\bin;%PATH%
-gcc.exe -Wl,--kill-at -shared -static main.c -o csvtab.wlx64 -m64 -s -Os -lgdi32 -lcomctl32
+gcc.exe -Wl,--kill-at -shared -static main.c -o csvtab.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -luxtheme
 ```
