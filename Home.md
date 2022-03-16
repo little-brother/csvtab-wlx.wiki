@@ -21,7 +21,7 @@
  
 # Settings
 Check `csvtab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
-If the plugin folder contains `csvtab.ini` then settings will be read from it.
+If the plugin folder contains `csvtab.ini` then settings will be read from it.<br>
 Check `default.ini` in a distributive to get available options and their descriptions.
 
 > RGB colors are integer values. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899). 
