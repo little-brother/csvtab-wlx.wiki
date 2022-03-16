@@ -20,7 +20,7 @@
 |Alt + Cell click|Extract an url from the cell and open it in a browser|
  
 # Settings
-Check `csvtab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
+Settings are stored in `csvtab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
 If the plugin folder contains `csvtab.ini` then settings will be read from it.<br>
 Check `default.ini` in a distributive to get available options and their descriptions.
 
